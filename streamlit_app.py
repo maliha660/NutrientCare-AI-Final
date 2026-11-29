@@ -60,18 +60,21 @@ st.set_page_config(
 )
 
 # --------------------------------------------------
+
+# --------------------------------------------------
 # PREMIUM DESIGN
 # --------------------------------------------------
 
 st.markdown(
     """
-   st.markdown(
-    """
     <style>
 
     .stApp {
-        background: #F7F8EF;
-        color: #263D32;
+        background: linear-gradient(
+            135deg,
+            #f0faf6 0%,
+            #f5f8ff 100%
+        );
     }
 
     [data-testid="stHeader"] {
@@ -79,28 +82,24 @@ st.markdown(
     }
 
     h1, h2, h3 {
-        color: #285943 !important;
+        color: #145c50 !important;
         font-weight: 750 !important;
     }
 
-    p, label, span {
-        color: #354B3D;
-    }
-
-    [data-testid="stSidebar"] {
-        background: #E4EBDD;
-    }
-
     [data-testid="stMetric"] {
-        background: #FFFFFF;
-        border: 1px solid #D5E3D2;
+        background: white;
+        border: 1px solid #d9eee6;
         padding: 20px;
         border-radius: 18px;
-        box-shadow: 0 5px 18px rgba(40, 89, 67, 0.07);
+        box-shadow: 0 5px 18px rgba(20, 92, 80, 0.07);
     }
 
     div.stButton > button {
-        background: #739879;
+        background: linear-gradient(
+            90deg,
+            #168c73,
+            #25b58d
+        );
         color: white;
         border: none;
         border-radius: 12px;
@@ -109,20 +108,24 @@ st.markdown(
     }
 
     div.stButton > button:hover {
-        background: #456F52;
+        background: #116c59;
         color: white;
+        border: none;
     }
 
     button[data-baseweb="tab"] {
-        background: #EDF2E8;
         border-radius: 10px;
         padding: 12px 15px;
         font-weight: 600;
     }
 
     button[data-baseweb="tab"][aria-selected="true"] {
-        background: #D7E8D5;
-        color: #285943;
+        background: #dff5ec;
+        color: #116c59;
+    }
+
+    [data-testid="stSidebar"] {
+        background: #e6f5ee;
     }
 
     [data-testid="stAlert"] {
@@ -135,16 +138,26 @@ st.markdown(
     }
 
     .hero {
-        background: linear-gradient(135deg, #285943, #88A98A);
+        background: linear-gradient(
+            135deg,
+            #145c50,
+            #25b58d
+        );
         padding: 32px;
         border-radius: 22px;
         color: white;
         margin-bottom: 25px;
-        box-shadow: 0 10px 30px rgba(40, 89, 67, 0.18);
+        box-shadow: 0 10px 30px rgba(20, 92, 80, 0.18);
     }
 
-    .hero h1, .hero p {
+    .hero h1 {
         color: white !important;
+        margin-bottom: 8px;
+    }
+
+    .hero p {
+        color: #f2fffb;
+        font-size: 17px;
     }
 
     </style>
@@ -152,10 +165,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-    </style>
-    """,
-    unsafe_allow_html=True
-)
 
 # --------------------------------------------------
 # SIDEBAR
