@@ -12,10 +12,11 @@ from gtts import gTTS
 # --------------------------------------------------
 
 PROJECT = os.path.dirname(os.path.abspath(__file__))
-DATASET_DIR = os.path.join(PROJECT, "dataset")
-MODEL_DIR = os.path.join(PROJECT, "models")
+DATASET_DIR = PROJECT
+MODEL_DIR = PROJECT
 OUTPUT_DIR = os.path.join(PROJECT, "outputs")
 
+os.makedirs(OUTPUT_DIR, exist_ok=True)
 # --------------------------------------------------
 # LOAD DATA
 # --------------------------------------------------
